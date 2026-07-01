@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.quizapp.Main",
+            "projectName": "FINAL PROJECT_e89dde24"
+        },
+        {
+            "type": "java",
+            "name": "Run QuizApp (Main)",
+            "request": "launch",
+            "mainClass": "com.quizapp.Main",
+            "projectName": "QuizApp"
+        }
+    ]
+}
