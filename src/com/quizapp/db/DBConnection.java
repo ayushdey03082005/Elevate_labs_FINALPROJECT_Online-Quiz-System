@@ -11,7 +11,7 @@ public class DBConnection {
             // "jdbc:mysql://localhost:3306/quiz_system?useSSL=false&serverTimezone=UTC"
             "jdbc:mysql://localhost:3306/quiz_system?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     private static final String USER = "root";
-    private static final String PASSWORD = "@YU$H23242()";
+    private static final String PASSWORD = "Enter_your_rootPassword";
     // --------------------------------------------------------
 
     public static Connection getConnection() throws SQLException {
